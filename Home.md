@@ -17,7 +17,7 @@
 
 ### 新增学生教师信息
 > POST: urlBase/user/insert
-## 新增学生信息提交参数
+#### 新增学生信息提交参数
 > { id:"学号",name:"姓名", age:"20", sex:"男", major:"专业", depart:"部门",term:'学期',year:'年级'}
 
 
