@@ -18,9 +18,9 @@
 
 ### 新增学生教师信息
 > POST: urlBase/user/insert
-** 新增学生信息提交参数
+- 新增学生信息提交参数
 > { role: 0， id:"学号",name:"姓名", age:"20", sex:"男", major:"专业", depart:"部门",term:'学期',year:'年级'}
-** 新增教师信息提交参数
+- 新增教师信息提交参数
 > { role: 1， id:'编号', tname:'姓名', tsex:'性别', tdepart:'部门', class_cno:'课程'}
 
 
