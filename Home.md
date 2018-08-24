@@ -33,7 +33,7 @@
 ### 新增课程
 > POST: urlBase/user/insert
 - 新增学生信息提交参数
-> { id:'课程id', name:'课程名', credit:'学分', ctime:'学时', teacher_id:'教师编号'}
+> { id:'课程id', name:'课程名', credit:'学分', ctime:'学时',type:'选修/必修', teacher_id:'教师编号'}
 
 ### 删除课程信息
 > DEL: urlBase/class/delete/{id}
@@ -42,7 +42,7 @@
 ### 修改课程信息
 > PUT: urlBase/class/edit
 - 修改学生信息提交参数
-> { id:'课程id',name:'课程名', credit:'学分', ctime:'学时', teacher_id:'教师编号'}
+> { id:'课程id',name:'课程名', credit:'学分', ctime:'学时',type:'选修/必修' teacher_id:'教师编号'}
 
 ### 获取所有课程信息
 > GET: urlBase/studentdb/class/info
