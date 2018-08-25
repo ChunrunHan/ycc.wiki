@@ -31,7 +31,7 @@
 > { role: 1， id:'编号', tname:'姓名', tsex:'性别', tdepart:'部门', class_cno:'课程',passwd:'密码'}
 
 ### 新增课程
-> POST: urlBase/user/insert
+> POST: urlBase/class/insert
 - 新增学生信息提交参数
 > { id:'课程id', name:'课程名', credit:'学分', ctime:'学时',type:'选修/必修', teacher_id:'教师编号'}
 
