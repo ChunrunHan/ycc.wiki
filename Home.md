@@ -45,7 +45,7 @@
 > { id:'课程id',name:'课程名', credit:'学分', ctime:'学时',type:'选修/必修' teacher_id:'教师编号'}
 
 ### 获取所有课程信息
-> GET: urlBase/studentdb/class/info
+> GET: urlBase/class/info
 - 返回所有课程
 
 
