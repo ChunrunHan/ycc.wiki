@@ -12,6 +12,10 @@
 > GET: urlBase/teacher/info/{page}/{size}
 - page: 页数，从0开始。 size：条数，一页多少条数据。
 
+### 获取教师id和tname
+> GET: urlBase/teacher/id
+- 返回： [{id:'xxx',tname:'xxx'}] 
+
 ### 新增学生教师信息
 > POST: urlBase/user/insert
 - 新增学生信息提交参数
