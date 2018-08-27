@@ -51,5 +51,3 @@
 ### 获取所有课程信息
 > GET: urlBase/class/info
 - 返回所有课程
-
-
